@@ -1,0 +1,1 @@
+NPE TaskManager PRO uses MongoDB database.
