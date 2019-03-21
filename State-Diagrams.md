@@ -1,0 +1,1 @@
+![](https://github.com/s1hagog/TaskManagerRepo/blob/tasksDev/diag/StateMachine.jpg)
