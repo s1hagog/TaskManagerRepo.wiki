@@ -1,1 +1,1 @@
-(The use case diagram will be here, once I will figure out how to place it here)
+![](https://drive.google.com/file/d/1FfayGMa9FuutecBBn3DE8VO2NMLjzWWL/view)
