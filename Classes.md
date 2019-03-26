@@ -9,3 +9,6 @@ This model helps for better manipulation with the code. As well as it allows to 
 Current Entity Classes:
 * Login
 * User
+* Task
+* Project
+* Manager
