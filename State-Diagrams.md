@@ -1,1 +1,1 @@
-![](https://github.com/s1hagog/TaskManagerRepo/blob/tasksDev/diag/StateMachine.jpg)
+![](https://github.com/s1hagog/TaskManagerRepo/blob/master/diag/StateMachine.jpg)
