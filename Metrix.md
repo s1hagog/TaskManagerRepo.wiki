@@ -4,8 +4,9 @@
    - user information screen updated and redesigned => tested and completed
       - user interface changed, user can display his information and change it 
    - user task information screen introduced => tested and completed
+      - user can visualize his task, check and modify its status 
    - user information update screen introduced => tested and completed
-
+      - user can update or modify its information
 
 ### Iteration 3
 - issues and implementation
