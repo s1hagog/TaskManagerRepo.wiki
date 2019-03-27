@@ -1,3 +1,10 @@
+### Iteration 1
+  - issues and implementations to complete
+    -introduce data base and implement on project => completed
+    -introduce log in screen and basic communication with database => completed
+      - user can display and edit user information
+    - create diagrams and crc cards for use cases    
+   
 ### Iteration 2 
  - issues and implementation completed
    - controller , boundary, db Manager classes introduced => tested and completed
